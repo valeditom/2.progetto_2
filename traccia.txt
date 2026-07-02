@@ -1,0 +1,49 @@
+Progetto#2 — Analisi vendite realistica
+
+Traccia:
+
+Sei un data analyst in un’azienda di e-commerce. Ti vengono forniti:
+
+o Un CSV con ordini clienti (ordini.csv) .
+
+o Un JSON con informazioni prodotto (prodotti.json).
+
+o Un CSV con dati clienti (clienti.csv).
+
+Questo progetto simula una situazione reale in cui occorre integrare fonti dati multiple,
+
+ottimizzare memoria, applicare filtri complessi, aggregazioni avanzate e serializzazione
+
+e'iciente, come capita quotidianamente in un contesto lavorativo di Data Analyst o
+
+Business Intelligence.
+
+Consegna
+
+Parte 1 – Crea i seguenti DataSet
+
+1. Ordini.csv: 100.000 righe con ClienteID, ProdottoID, Quantità e DataOrdine.
+
+2. prodotti.json: 20 prodotti con Categoria e Fornitore.
+
+3. clienti.csv: 5.000 clienti con Regione e Segmento.
+
+Parte 2 – Creare un DataFrame unificato
+
+4. Unisci ordini.
+
+5. Unisci prodotti.
+
+6. Unisci clienti
+
+Parte 3 – Ottimizzazione
+
+7. Ottimizzare i tipi di dato.
+
+8. Ottimizzare l’uso della memoria.
+
+Parte 4 – Creare colonne e filtra i dati
+
+9. Crea una colonna calcolata (ValoreTotale = Prezzo * Quantità).
+
+10. Filtrare ordini con ValoreTotale > 100 e clienti
